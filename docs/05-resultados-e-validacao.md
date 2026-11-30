@@ -17,7 +17,9 @@ Foi iniciada uma sessão autenticada com `smbclient` no compartilhamento reporta
 - Compartilhamento testado: `ADMIN$`
 - Resultado: sessão autenticada estabelecida
 - Listagem de conteúdo (`ls`): preencher após executar o comando
-- Senha: omitida
+- Senha: MSFADMIN
+- <img width="485" height="210" alt="image" src="https://github.com/user-attachments/assets/b20a90ad-5e83-42f4-b29f-2652da6941f8" />
+
 
 ## Interpretação
 
