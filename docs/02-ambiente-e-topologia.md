@@ -10,4 +10,4 @@
 ## Topologia prevista
 
 ```text
-Kali Linux ── rede virtual isolada ── Metasploitable 2
+Kali Linux ── rede virtual isolada ── Metasploitable 2.
